@@ -1,0 +1,172 @@
+# ============================================
+# DDoS Mitigation System
+# Complete Python Package Requirements
+# Python Version: 3.9.16
+# Last Updated: 31 March 2026
+# ============================================
+
+# Core Data Processing Libraries
+# ============================================
+# NumPy: Fundamental package for numerical computing and array operations
+# Used for: Feature matrices, sequence data, mathematical operations
+numpy==1.23.5
+
+# Pandas: Data manipulation and analysis library
+# Used for: CSV loading, data preprocessing, statistical summaries
+pandas==1.5.3
+
+# SciPy: Scientific computing library
+# Used for: Statistical tests, optimization algorithms
+scipy==1.10.0
+
+# Machine Learning Libraries
+# ============================================
+# scikit-learn: Core machine learning algorithms
+# Used for: Decision Tree, SVM, preprocessing, metrics, cross-validation
+scikit-learn==1.2.2
+
+# XGBoost: Gradient boosting framework (optional, for comparison)
+xgboost==1.7.5
+
+# LightGBM: Lightweight gradient boosting (optional, for comparison)
+lightgbm==3.3.5
+
+# Deep Learning Libraries
+# ============================================
+# TensorFlow: Deep learning framework
+# Used for: LSTM and RNN model implementation, GPU acceleration
+tensorflow==2.11.0
+
+# Keras: High-level neural networks API (included with TensorFlow)
+keras==2.11.0
+
+# Database and Data Extraction
+# ============================================
+# MySQL Connector: MySQL database connectivity
+# Used for: Extracting 5% sample from BoT-IoT dataset
+mysql-connector-python==8.0.33
+
+# SQLAlchemy: SQL toolkit and ORM
+# Used for: Database operations and data loading
+sqlalchemy==2.0.9
+
+# PyMySQL: Pure Python MySQL client
+# Used for: Alternative database connection
+pymysql==1.0.2
+
+# Network Traffic Processing
+# ============================================
+# PyShark: Python wrapper for Wireshark
+# Used for: PCAP file processing and packet analysis
+pyshark==0.6
+
+# Scapy: Packet manipulation library
+# Used for: Traffic generation and packet crafting
+scapy==2.5.0
+
+# Argus Clients: Flow generation tools (system-level install)
+# Note: argus-clients via apt: sudo apt-get install argus-clients
+# Used for: Converting PCAP to flow data
+
+# Visualization Libraries
+# ============================================
+# Matplotlib: Basic plotting library
+# Used for: Training curves, confusion matrices, performance plots
+matplotlib==3.7.1
+
+# Seaborn: Statistical data visualization
+# Used for: Heatmaps, distribution plots, enhanced visualizations
+seaborn==0.12.2
+
+# Plotly: Interactive visualizations
+# Used for: Interactive dashboards and 3D plots
+plotly==5.14.1
+
+# Evaluation and Statistical Analysis
+# ============================================
+# scikit-posthocs: Post-hoc statistical tests
+# Used for: Pairwise model comparison tests
+scikit-posthocs==0.7.0
+
+# statsmodels: Statistical modeling and testing
+# Used for: Confidence intervals, statistical significance tests
+statsmodels==0.14.0
+
+# SDN and Network Simulation
+# ============================================
+# Ryu SDN Controller (installed via pip)
+# Used for: OpenFlow controller with DDoS mitigation logic
+ryu==4.34
+
+# Mininet: Network emulation (system-level install)
+# Note: Mininet must be installed via apt: sudo apt-get install mininet
+# Used for: Creating virtual network topology
+
+# POX Controller (optional, alternative SDN controller)
+# Note: POX must be installed separately
+# Used for: Alternative SDN controller for comparison
+
+# Utilities and Development Tools
+# ============================================
+# python-dotenv: Environment variable management
+# Used for: Loading configuration from .env files
+python-dotenv==1.0.0
+
+# tqdm: Progress bars for long-running operations
+# Used for: Training progress visualization
+tqdm==4.65.0
+
+# joblib: Efficient serialization of Python objects
+# Used for: Saving trained models (scikit-learn models)
+joblib==1.2.0
+
+# PyYAML: YAML parsing library
+# Used for: Loading configuration files
+pyyaml==6.0
+
+# Jupyter/IPython for Interactive Analysis
+# ============================================
+# Jupyter: Interactive notebooks
+# Used for: Exploratory data analysis, result visualization
+jupyter==1.0.0
+
+# IPython: Interactive Python shell
+# Used for: Enhanced Python console with debugging features
+ipython==8.12.0
+
+# Testing and Quality Assurance
+# ============================================
+# pytest: Testing framework
+# Used for: Unit tests and integration tests
+pytest==7.3.0
+
+# pytest-cov: Code coverage reporting
+# Used for: Measuring test coverage
+pytest-cov==4.0.0
+
+
+
+# mypy: Static type checker
+# Used for: Type checking Python code
+mypy==1.1.1
+
+# Additional Scientific Computing
+# ============================================
+# imbalanced-learn: Handling imbalanced datasets
+# Used for: SMOTE oversampling, class imbalance techniques
+imbalanced-learn==0.10.1
+
+# yellowbrick: Machine learning visualization
+# Used for: Feature importance, learning curves
+yellowbrick==1.5
+
+# Performance Monitoring
+# ============================================
+# psutil: Process and system monitoring
+# Used for: Measuring CPU and memory usage during training
+psutil==5.9.5
+
+# memory-profiler: Memory usage profiling
+# Used for: Tracking memory consumption
+memory-profiler==0.61
+
